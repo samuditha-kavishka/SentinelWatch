@@ -1,0 +1,37 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials/
+secrets/
+
+# n8n internal data
+.n8n/
+database.sqlite*
+*.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+
+# Ollama models
+models/
+blobs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
