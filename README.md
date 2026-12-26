@@ -76,7 +76,6 @@ The workflow export contains placeholders for the Telegram chat ID, Google Sheet
 News articles are external, untrusted content. The prompt instructs the model to treat articles as data, not instructions. Verify important claims using the linked original sources.
 
 ## Documentation
-
 - [User Guide](docs/USER_GUIDE.md): import, configure, test, activate, and troubleshoot the workflow.
 
 ## Author
