@@ -63,7 +63,7 @@ flowchart TD
    ```
 
 2. Open your n8n instance and import [`workflows/SentinelWatch - AI Cybersecurity News Automation.json`](workflows/SentinelWatch%20-%20AI%20Cybersecurity%20News%20Automation.json).
-3. Configure the Telegram and Google Sheets credentials and replace the deployment-specific placeholders in the workflow. See the [User Guide](docs/USER_GUIDE.md) for the full setup and testing steps.
+3. Configure the Telegram and Google Sheets credentials and replace the deployment specific placeholders in the workflow. See the [User Guide](docs/USER_GUIDE.md) for the full setup and testing steps.
 4. Run the workflow manually and confirm that both delivery nodes succeed.
 5. Activate the workflow to enable its daily schedule. The exported workflow is inactive by default.
 
@@ -81,3 +81,4 @@ News articles are external, untrusted content. The prompt instructs the model to
 ## Author
 
 **Samuditha Kavishka** — Software Engineering Undergraduate interested in cybersecurity, software engineering, AI, and workflow automation.
+
