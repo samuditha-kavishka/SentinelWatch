@@ -8,7 +8,7 @@
 ![Telegram](https://img.shields.io/badge/Telegram-Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-Storage-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 
-SentinelWatch is a self-hosted n8n workflow that collects cybersecurity news from RSS feeds, summarizes selected articles with a local Ollama model, sends a briefing to Telegram, and appends a report to Google Sheets.
+SentinelWatch is a self-hosted n8n workflow that collects cybersecurity news from RSS feeds, summarizes selected articles with a local Ollama model, sends a briefing to Telegram and appends a report to Google Sheets.
 
 ## What it does
 
